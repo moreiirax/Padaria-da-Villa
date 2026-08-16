@@ -1,0 +1,408 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+
+body {
+    background: #FFF8EF;
+}
+
+
+
+header {
+
+    width: 100%;
+    background: #6B3E26;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+
+}
+
+
+
+nav a {
+    position: relative;
+    color: #fff;
+    text-decoration: none;
+    transition: color .3s ease;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #d8a25a;
+    transition: all .3s ease;
+    transform: translateX(-50%);
+}
+
+nav a:hover {
+    color: #d8a25a;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+
+.logo-container {
+    width: 100px;
+    height: 60px;
+    position: relative;
+}
+
+.logotipo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* REFLEXO SOMENTE NA LOGO */
+.logo-container::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        110deg,
+        transparent 40%,
+        rgba(255, 255, 255, 0.9) 50%,
+        transparent 60%
+    );
+
+    background-size: 250% 100%;
+    background-position: -150% 0;
+
+    -webkit-mask-image: url("../img/nome-logo padaria da villa.png");
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+    -webkit-mask-type: alpha;
+
+    mask-image: url("../img/nome-logo padaria da villa.png");
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+    mask-type: alpha;
+
+    animation: brilhoLogo 2.5s linear infinite;
+
+    pointer-events: none;
+}
+
+
+
+header ul {
+
+    display: flex;
+    gap: 30px;
+    list-style: none;
+
+}
+
+
+header a {
+
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+
+}
+
+
+#sobre {
+    width: 100%;
+    padding: 140px 10% 80px;
+    background: #f8efe4;
+
+}
+
+
+.conteudo-sobre {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+
+}
+
+
+.imagens-sobre {
+
+    flex: 1px;
+    position: relative;
+    max-width: 500px;
+
+}
+
+
+.imagem-principal {
+
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+
+}
+
+
+.imagem-secundaria {
+
+    width: 200px;
+    position: absolute;
+    bottom: -30px;
+    right: -30px;
+    border-radius: 15px;
+
+}
+
+
+.texto-sobre {
+    flex: 1px;
+}
+
+
+.texto-sobre span {
+
+    color: #d97706;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 14px;
+
+}
+
+
+.texto-sobre h2 {
+
+    font-size: 42px;
+    color: #b22222;
+    margin: 15px 0 25px;
+
+}
+
+
+.paragrafo-sobre,
+.paragrafo-sobre-2 {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+
+.lista-sobre {
+
+    margin-top: 20px;
+
+}
+
+
+.lista-sobre li {
+
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    font-size: 17px;
+
+}
+
+
+.lista-sobre i {
+
+    color: #b22222;
+
+}
+
+#galeria {
+    background-color: #F2E4D3;
+    padding: 50px;
+    height: 600px;
+}
+
+#galeria h2 {
+    color: #4A2C1A;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.mySwiper {
+    width: 100%;
+    height: 430px;
+}
+
+swiper-slide {
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #444;
+    color: white;
+    font-size: 18px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+swiper-slide::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.texto-slide {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+.texto-slide h3 {
+    font-size: 40px;
+    font-weight: 300;
+    letter-spacing: 3px;
+}
+
+.mySwiper::part(pagination) {
+    bottom: 20px;
+}
+
+.mySwiper::part(bullet) {
+    background: #6B3E26;
+    opacity: 1;
+}
+
+.mySwiper::part(bullet-active) {
+    background: #D97706;
+    opacity: 1;
+}
+
+footer {
+    height: 40dvh;
+    background: #2B1C12;
+    color: white;
+    padding: 40px 0;
+}
+
+footer section menu a {
+    color: #F2E4D3;
+}
+
+
+.container {
+
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+
+.logo {
+
+    width: 30%;
+
+}
+
+
+footer section {
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+footer p {
+    color: #F2E4D3;
+}
+
+
+footer h2 {
+
+    color: #ffcf70;
+
+}
+
+footer h3 {
+
+    color: #ffcf70;
+
+}
+
+
+a {
+
+    color: white;
+    text-decoration: none;
+}
+
+#menu a {
+    color: #F2E4D3;
+    transition: color .3s ease;
+}
+
+#menu a:hover {
+    color: #ffcf70;
+}
+
+hr {
+    border: none;
+    width: 90%;
+    height: 3px;
+    background-color: #41332A;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+
+.copyright {
+    color: #815a2f;
+    text-align: center;
+    margin-top: 30px;
+
+}
+
+
+@keyframes brilhoLogo {
+
+    0% {
+        background-position: -150% 0;
+    }
+
+    45% {
+        background-position: 150% 0;
+    }
+
+    100% {
+        background-position: 150% 0;
+    }
+
+}
