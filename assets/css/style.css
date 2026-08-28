@@ -411,3 +411,78 @@ hr {
     background: #6B3E26;
     color: #FFF8EF;
 }
+
+/* =========================================================
+   RESPONSIVIDADE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 15px 25px;
+    }
+
+    header ul {
+        gap: 15px;
+    }
+
+    #sobre {
+        padding: 120px 6% 60px;
+    }
+
+    .conteudo-sobre {
+        gap: 30px;
+    }
+
+    .texto-sobre h2 {
+        font-size: 32px;
+    }
+
+    .imagens-sobre {
+        max-width: 45%;
+    }
+
+    .texto-sobre {
+        max-width: 50%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 15px 20px;
+    }
+
+    header ul {
+        gap: 10px;
+    }
+
+    header a {
+        font-size: 12px;
+    }
+
+    .conteudo-sobre {
+        flex-direction: column;
+    }
+
+    .imagens-sobre {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .texto-sobre {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .texto-sobre h2 {
+        font-size: 30px;
+    }
+
+    #galeria {
+        padding: 30px 15px;
+    }
+
+}
